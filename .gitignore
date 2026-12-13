@@ -1,0 +1,20 @@
+# Environment secrets (never commit real keys)
+.env
+.env.local
+
+# Node.js dependencies
+node_modules/
+
+# Generated notebook outputs and archives
+output/
+*.zip
+
+# Jupyter / Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
